@@ -9,7 +9,7 @@
 
 ## About Me
 
-I am a 4th-year B.Tech Data Science Engineering student at GH Raisoni College of Engineering and Management, Nagpur (2022–2026), specializing in **Data Science**.
+I am a 4th-year B.Tech Data Science Engineering student at GH Raisoni College of Engineering and Management, Nagpur | 2022-2026
 
 **Key Highlights:**
 - **CGPA**: 9.57
