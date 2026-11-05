@@ -9,11 +9,12 @@
 
 ## About Me
 
-I am a 4th-year B.Tech Data Science Engineering student at GH Raisoni College of Engineering and Management, Nagpur | 2022-2026
+I am Data Science Engineering graduate from GH Raisoni College of Engineering and Management, Nagpur | 2022-2026
 
 **Key Highlights:**
 - **CGPA**: 9.57
 - **Department Topper** – All Semesters
+- **Gold Medalist**
 - Hands-on experience building RAG, AWS Services, AI agents, automation workflows, and Data Analytics.
 
 I focus on designing intelligent AI agents, developing LLM-powered applications, automating workflows, and converting raw data into measurable business impact. My expertise centers on building scalable, production-ready AI systems rather than academic prototypes.
